@@ -1,0 +1,197 @@
+{
+  "config": {
+    "rul_cap": 125,
+    "seq_len": 30,
+    "alert_threshold": 30,
+    "seed": 42
+  },
+  "FD001": {
+    "info": {
+      "n_train_units": 100,
+      "n_train_rows": 20631,
+      "life_min": 128,
+      "life_mean": 206.3,
+      "life_max": 362,
+      "dropped_columns": [
+        "s_1",
+        "s_10",
+        "s_16",
+        "s_18",
+        "s_19",
+        "s_5",
+        "setting_1",
+        "setting_2",
+        "setting_3"
+      ],
+      "sensors_used": [
+        "s_2",
+        "s_3",
+        "s_4",
+        "s_6",
+        "s_7",
+        "s_8",
+        "s_9",
+        "s_11",
+        "s_12",
+        "s_13",
+        "s_14",
+        "s_15",
+        "s_17",
+        "s_20",
+        "s_21"
+      ],
+      "n_test_units": 100
+    },
+    "metrics": {
+      "Baseline (mean)": {
+        "RMSE": 43.07,
+        "MAE": 35.9,
+        "NASA_score": 33629.2,
+        "train_time_s": 0.0
+      },
+      "Linear Regression": {
+        "RMSE": 22.33,
+        "MAE": 17.55,
+        "NASA_score": 1494.5,
+        "train_time_s": 0.0
+      },
+      "Random Forest": {
+        "RMSE": 18.95,
+        "MAE": 14.1,
+        "NASA_score": 740.6,
+        "train_time_s": 21.9
+      },
+      "Gradient Boosting": {
+        "RMSE": 19.93,
+        "MAE": 14.6,
+        "NASA_score": 928.7,
+        "train_time_s": 2.0
+      },
+      "LSTM": {
+        "RMSE": 14.73,
+        "MAE": 10.83,
+        "NASA_score": 352.9,
+        "train_time_s": 123.2
+      }
+    },
+    "maintenance_decision": {
+      "Baseline (mean)": {
+        "imminent_failures": 25,
+        "detected": 0,
+        "missed": 25,
+        "false_alarms": 0
+      },
+      "Linear Regression": {
+        "imminent_failures": 25,
+        "detected": 11,
+        "missed": 14,
+        "false_alarms": 0
+      },
+      "Random Forest": {
+        "imminent_failures": 25,
+        "detected": 18,
+        "missed": 7,
+        "false_alarms": 1
+      },
+      "Gradient Boosting": {
+        "imminent_failures": 25,
+        "detected": 17,
+        "missed": 8,
+        "false_alarms": 1
+      },
+      "LSTM": {
+        "imminent_failures": 25,
+        "detected": 23,
+        "missed": 2,
+        "false_alarms": 1
+      }
+    }
+  },
+  "FD003": {
+    "info": {
+      "sensors_used": [
+        "s_2",
+        "s_3",
+        "s_4",
+        "s_6",
+        "s_7",
+        "s_8",
+        "s_9",
+        "s_10",
+        "s_11",
+        "s_12",
+        "s_13",
+        "s_14",
+        "s_15",
+        "s_17",
+        "s_20",
+        "s_21"
+      ],
+      "n_test_units": 100
+    },
+    "metrics": {
+      "Baseline (mean)": {
+        "RMSE": 45.07,
+        "MAE": 38.0,
+        "NASA_score": 57949.6,
+        "train_time_s": 0.0
+      },
+      "Linear Regression": {
+        "RMSE": 22.05,
+        "MAE": 17.33,
+        "NASA_score": 1691.7,
+        "train_time_s": 0.2
+      },
+      "Random Forest": {
+        "RMSE": 19.63,
+        "MAE": 14.68,
+        "NASA_score": 932.4,
+        "train_time_s": 26.6
+      },
+      "Gradient Boosting": {
+        "RMSE": 18.19,
+        "MAE": 13.84,
+        "NASA_score": 663.8,
+        "train_time_s": 1.8
+      },
+      "LSTM": {
+        "RMSE": 14.14,
+        "MAE": 9.68,
+        "NASA_score": 339.8,
+        "train_time_s": 183.0
+      }
+    },
+    "maintenance_decision": {
+      "Baseline (mean)": {
+        "imminent_failures": 20,
+        "detected": 0,
+        "missed": 20,
+        "false_alarms": 0
+      },
+      "Linear Regression": {
+        "imminent_failures": 20,
+        "detected": 11,
+        "missed": 9,
+        "false_alarms": 0
+      },
+      "Random Forest": {
+        "imminent_failures": 20,
+        "detected": 16,
+        "missed": 4,
+        "false_alarms": 1
+      },
+      "Gradient Boosting": {
+        "imminent_failures": 20,
+        "detected": 17,
+        "missed": 3,
+        "false_alarms": 0
+      },
+      "LSTM": {
+        "imminent_failures": 20,
+        "detected": 18,
+        "missed": 2,
+        "false_alarms": 1
+      }
+    }
+  }
+}
